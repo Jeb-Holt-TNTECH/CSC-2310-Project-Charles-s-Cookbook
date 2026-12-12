@@ -1,0 +1,40 @@
+Iteration Report
+Debugging Meeting
+
+Day: Wednesday November 11th
+Time: 4PM
+Location: Another room in the library
+
+Implementation Plan
+
+List each of the functions that will need to be developed to complete the Should Have user stories. Each
+method should have a single assigned teammate.
+
+Class 		Method 			        Assigned-To 	Purpose
+-----------------------------------------------------------------
+Recipe		Adjust Servings	        Miguel		To change servings for the amount of people I want to feed
+Pantry		Edit Pantry		        David		To change amount of an ingredient in the pantry and keep ingredients up to date
+R/P/SL		Check Already Have	    Jeb		    To check what recipes can be made with currently available ingredients
+Pantry		Fill Pantry		        David		To add newly purchased shopping list ingredients to the pantry
+Ingredients	Categorize Ingredients	Jeb		    To see what kinds of ingredients are in the pantry
+Recipe		Search Recipe		    Miguel		To see a specific recipe's details
+Shopping List	Add Custom Item		Jeb		    To add ingredients outside of what the recipe calls for
+Main		Ask Charles		        Miguel		I really don't know
+		
+		
+		
+
+Markdown Tables: Each | separates a column, and each new line creates a row. Copy an existing
+row to add entries.
+
+Revisions
+
+Briefly describe any significant changes made during development and why they were necessary. This
+might include things like:
+
+new methods or attributes
+stories that were not completed or assigned due to workload or time constraints
+changed class structure (moving a method to a different class)
+
+Team member:
+Revision: 

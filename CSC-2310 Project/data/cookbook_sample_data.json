@@ -1,0 +1,2171 @@
+{
+    "cookbook": {
+        "recipes": [
+            {
+                "recipe_id": 1,
+                "name": "Greek Chicken Salad",
+                "region": "Greece",
+                "type_of_food": "Main Dish",
+                "diet": [
+                    "Keto",
+                    "Gluten-Free"
+                ],
+                "servings": 1,
+                "ingredients": [
+                    {
+                        "ingredient_id": 1,
+                        "name": "Chicken Breast",
+                        "quantity": 6.0,
+                        "measurement": "oz",
+                        "category": "Meat"
+                    },
+                    {
+                        "ingredient_id": 2,
+                        "name": "Olive Oil",
+                        "quantity": 2.0,
+                        "measurement": "tbsp",
+                        "category": "Oil"
+                    },
+                    {
+                        "ingredient_id": 48,
+                        "name": "Lemon Juice",
+                        "quantity": 1.5,
+                        "measurement": "tbsp",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 55,
+                        "name": "Dried Oregano",
+                        "quantity": 1.0,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 31,
+                        "name": "Garlic, minced",
+                        "quantity": 1.0,
+                        "measurement": "clove",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 3,
+                        "name": "Cucumber",
+                        "quantity": 0.5,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 80,
+                        "name": "Kalamata Olives, pitted",
+                        "quantity": 5.0,
+                        "measurement": "pieces",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 4,
+                        "name": "Feta Cheese",
+                        "quantity": 0.25,
+                        "measurement": "cup",
+                        "category": "Dairy"
+                    },
+                    {
+                        "ingredient_id": 37,
+                        "name": "Salt and Black Pepper",
+                        "quantity": 1.0,
+                        "measurement": "to taste",
+                        "category": "Spices"
+                    }
+                ],
+                "directions": [
+                    "Marinate: Toss cubed chicken with 1 tablespoon of olive oil, half the lemon juice, minced garlic, oregano, salt, and pepper. Marinate for 15 minutes.",
+                    "Grill: Cook chicken chunks in a hot skillet or grill pan for about 6–8 minutes until golden brown and cooked through.",
+                    "Assemble: Combine chopped cucumber, Kalamata olives, and crumbled feta cheese in a serving bowl. Top with the hot grilled chicken.",
+                    "Dress: Whisk the remaining olive oil and lemon juice with a pinch of oregano and pour over the salad."
+                ],
+                "nutrition": {
+                    "calories_kcal": 510,
+                    "protein_g": 42.5,
+                    "fat_g": 35.4,
+                    "carbohydrates_g": 6.1,
+                    "fiber_g": 1.6,
+                    "sodium_mg": 840
+                },
+                "nutrition_basis": "Unspecified in source",
+                "servings_note": "Estimated yield; not specified in original dataset."
+            },
+            {
+                "recipe_id": 2,
+                "name": "Spaghetti and Meat Sauce",
+                "region": "Italy",
+                "type_of_food": "Main Dish",
+                "diet": [],
+                "servings": 4,
+                "ingredients": [
+                    {
+                        "ingredient_id": 5,
+                        "name": "Spaghetti",
+                        "quantity": 16,
+                        "measurement": "oz",
+                        "category": "Grains"
+                    },
+                    {
+                        "ingredient_id": 6,
+                        "name": "Ground Beef",
+                        "quantity": 1,
+                        "measurement": "lb",
+                        "category": "Meat"
+                    },
+                    {
+                        "ingredient_id": 7,
+                        "name": "Tomato Sauce",
+                        "quantity": 24,
+                        "measurement": "oz",
+                        "category": "Canned Goods"
+                    }
+                ],
+                "directions": [
+                    "Boil the spaghetti according to package directions.",
+                    "Brown the ground beef and drain excess fat.",
+                    "Add tomato sauce to the beef and simmer.",
+                    "Serve the meat sauce over the spaghetti."
+                ],
+                "nutrition": {
+                    "calories_kcal": 620,
+                    "protein_g": 32,
+                    "fat_g": 21,
+                    "carbohydrates_g": 75,
+                    "fiber_g": 5,
+                    "sodium_mg": 910
+                }
+            },
+            {
+                "recipe_id": 3,
+                "name": "Vegetable Stir Fry",
+                "region": "China",
+                "type_of_food": "Main Dish",
+                "diet": [
+                    "Vegetarian"
+                ],
+                "servings": 2,
+                "ingredients": [
+                    {
+                        "ingredient_id": 8,
+                        "name": "Broccoli",
+                        "quantity": 2,
+                        "measurement": "cups",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 9,
+                        "name": "Bell Pepper",
+                        "quantity": 1,
+                        "measurement": "whole",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 10,
+                        "name": "Soy Sauce",
+                        "quantity": 3,
+                        "measurement": "tbsp",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 2,
+                        "name": "Olive Oil",
+                        "quantity": 1,
+                        "measurement": "tbsp",
+                        "category": "Oil"
+                    }
+                ],
+                "directions": [
+                    "Chop the vegetables into bite-sized pieces.",
+                    "Heat oil in a large skillet.",
+                    "Cook the vegetables until tender.",
+                    "Add soy sauce and stir before serving."
+                ],
+                "nutrition": {
+                    "calories_kcal": 280,
+                    "protein_g": 9,
+                    "fat_g": 12,
+                    "carbohydrates_g": 34,
+                    "fiber_g": 9,
+                    "sodium_mg": 720
+                }
+            },
+            {
+                "recipe_id": 4,
+                "name": "Grilled Cheese",
+                "region": "USA",
+                "type_of_food": "Main Dish",
+                "diet": [
+                    "Vegetarian"
+                ],
+                "servings": 1,
+                "ingredients": [
+                    {
+                        "ingredient_id": 11,
+                        "name": "Butter",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Dairy"
+                    },
+                    {
+                        "ingredient_id": 12,
+                        "name": "Bread (your choice)",
+                        "quantity": 2.0,
+                        "measurement": "slices",
+                        "category": "Grains"
+                    },
+                    {
+                        "ingredient_id": 13,
+                        "name": "Cheese",
+                        "quantity": 1.0,
+                        "measurement": "slice (1–2)",
+                        "category": "Dairy"
+                    }
+                ],
+                "directions": [
+                    "Heat a skillet over medium-low heat.",
+                    "Butter one side of each slice of bread.",
+                    "Place one slice butter-side down in the skillet.",
+                    "Add cheese and place the second slice on top, butter-side up.",
+                    "Cook for about 3–4 minutes per side, until golden brown and the cheese has melted.",
+                    "Remove, cut, and serve."
+                ],
+                "nutrition": {
+                    "calories_kcal": 400,
+                    "protein_g": 14,
+                    "fat_g": 22,
+                    "carbohydrates_g": 35,
+                    "fiber_g": 2,
+                    "sodium_mg": 700
+                },
+                "nutrition_basis": "Per 1 sandwich"
+            },
+            {
+                "recipe_id": 5,
+                "name": "Black Bean Quesadilla",
+                "region": "Mexico",
+                "type_of_food": "Main Dish",
+                "diet": [
+                    "Vegetarian"
+                ],
+                "servings": 2,
+                "ingredients": [
+                    {
+                        "ingredient_id": 14,
+                        "name": "Flour Tortillas",
+                        "quantity": 2.0,
+                        "measurement": "whole",
+                        "category": "Grains"
+                    },
+                    {
+                        "ingredient_id": 15,
+                        "name": "Black Beans, drained",
+                        "quantity": 0.5,
+                        "measurement": "cup",
+                        "category": "Canned Goods"
+                    },
+                    {
+                        "ingredient_id": 16,
+                        "name": "Shredded Cheese",
+                        "quantity": 0.5,
+                        "measurement": "cup",
+                        "category": "Dairy"
+                    },
+                    {
+                        "ingredient_id": 17,
+                        "name": "Bell Pepper, diced",
+                        "quantity": 0.25,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 18,
+                        "name": "Onion, diced",
+                        "quantity": 0.25,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 19,
+                        "name": "Cumin",
+                        "quantity": 0.25,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 20,
+                        "name": "Salt and Pepper",
+                        "quantity": 1.0,
+                        "measurement": "to taste",
+                        "category": "Spices"
+                    }
+                ],
+                "directions": [
+                    "Mash the black beans slightly and season with cumin, salt, and pepper.",
+                    "Place the beans, cheese, bell pepper, and onion over one tortilla.",
+                    "Top with the second tortilla.",
+                    "Cook in a skillet over medium heat for 2–3 minutes per side.",
+                    "Remove when the tortilla is browned and the cheese has melted.",
+                    "Cut into wedges and serve."
+                ],
+                "nutrition": {
+                    "calories_kcal": 450,
+                    "protein_g": 20,
+                    "fat_g": 16,
+                    "carbohydrates_g": 58,
+                    "fiber_g": 10,
+                    "sodium_mg": 700
+                },
+                "nutrition_basis": "Per serving; recipe states 2 servings"
+            },
+            {
+                "recipe_id": 6,
+                "name": "Vegetarian Mapo Tofu",
+                "region": "China",
+                "type_of_food": "Main Dish",
+                "diet": [
+                    "Vegetarian"
+                ],
+                "servings": 4,
+                "ingredients": [
+                    {
+                        "ingredient_id": 21,
+                        "name": "Firm Tofu, cubed",
+                        "quantity": 1.0,
+                        "measurement": "lb",
+                        "category": "Other"
+                    },
+                    {
+                        "ingredient_id": 22,
+                        "name": "Shiitake Mushrooms, sliced",
+                        "quantity": 4.0,
+                        "measurement": "oz",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 23,
+                        "name": "Cooking Oil",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Oil"
+                    },
+                    {
+                        "ingredient_id": 24,
+                        "name": "Fermented Black Bean Paste",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 25,
+                        "name": "Doubanjiang",
+                        "quantity": 1.0,
+                        "measurement": "tbsp (1–2)",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 26,
+                        "name": "Low-sodium Soy Sauce",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 27,
+                        "name": "Vegetable Broth",
+                        "quantity": 0.75,
+                        "measurement": "cup",
+                        "category": "Canned Goods"
+                    },
+                    {
+                        "ingredient_id": 28,
+                        "name": "Rice Vinegar",
+                        "quantity": 1.0,
+                        "measurement": "tsp",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 29,
+                        "name": "Sesame Oil",
+                        "quantity": 1.0,
+                        "measurement": "tsp",
+                        "category": "Oil"
+                    },
+                    {
+                        "ingredient_id": 30,
+                        "name": "Ginger, minced",
+                        "quantity": 1.0,
+                        "measurement": "tsp",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 31,
+                        "name": "Garlic, minced",
+                        "quantity": 2.0,
+                        "measurement": "cloves",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 32,
+                        "name": "Scallions, sliced",
+                        "quantity": 2.0,
+                        "measurement": "whole",
+                        "category": "Produce"
+                    }
+                ],
+                "directions": [
+                    "Press and cube the tofu.",
+                    "Heat oil in a large pan and briefly cook the ginger and garlic.",
+                    "Add mushrooms and cook until softened.",
+                    "Stir in the bean paste, chili bean paste, soy sauce, broth, and vinegar.",
+                    "Simmer for about 5 minutes.",
+                    "Gently add the tofu and simmer another 3–5 minutes.",
+                    "Finish with sesame oil and scallions."
+                ],
+                "nutrition": {
+                    "calories_kcal": 177,
+                    "protein_g": 11,
+                    "fat_g": 10,
+                    "carbohydrates_g": 8,
+                    "fiber_g": 2,
+                    "sodium_mg": 666
+                },
+                "nutrition_basis": "Per serving; recipe states 4 servings"
+            },
+            {
+                "recipe_id": 7,
+                "name": "Spanakopita",
+                "region": "Greece",
+                "type_of_food": "Appetizer / Main Dish",
+                "diet": [
+                    "Vegetarian"
+                ],
+                "servings": 6,
+                "ingredients": [
+                    {
+                        "ingredient_id": 33,
+                        "name": "Phyllo Dough",
+                        "quantity": 1.0,
+                        "measurement": "package",
+                        "category": "Grains"
+                    },
+                    {
+                        "ingredient_id": 34,
+                        "name": "Spinach",
+                        "quantity": 1.0,
+                        "measurement": "lb",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 4,
+                        "name": "Feta Cheese",
+                        "quantity": 6.0,
+                        "measurement": "oz",
+                        "category": "Dairy"
+                    },
+                    {
+                        "ingredient_id": 35,
+                        "name": "Eggs",
+                        "quantity": 2.0,
+                        "measurement": "whole",
+                        "category": "Other"
+                    },
+                    {
+                        "ingredient_id": 18,
+                        "name": "Onion, diced",
+                        "quantity": 0.25,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 31,
+                        "name": "Garlic, minced",
+                        "quantity": 2.0,
+                        "measurement": "cloves",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 2,
+                        "name": "Olive Oil",
+                        "quantity": 2.0,
+                        "measurement": "tbsp",
+                        "category": "Oil"
+                    },
+                    {
+                        "ingredient_id": 36,
+                        "name": "Parsley, chopped",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 37,
+                        "name": "Salt and Black Pepper",
+                        "quantity": 1.0,
+                        "measurement": "to taste",
+                        "category": "Spices"
+                    }
+                ],
+                "directions": [
+                    "Preheat oven to 350°F.",
+                    "Cook the onion and garlic in a small amount of olive oil.",
+                    "Add spinach and cook until wilted; drain excess liquid.",
+                    "Combine spinach mixture with feta, eggs, parsley, salt, and pepper.",
+                    "Layer sheets of phyllo dough in a baking dish, brushing lightly with olive oil between layers.",
+                    "Spread the spinach filling over the phyllo.",
+                    "Cover with additional phyllo layers.",
+                    "Bake approximately 35–45 minutes, until golden brown.",
+                    "Cool slightly before cutting and serving."
+                ],
+                "nutrition": {
+                    "calories_kcal": 300,
+                    "protein_g": 10,
+                    "fat_g": 18,
+                    "carbohydrates_g": 25,
+                    "fiber_g": 3,
+                    "sodium_mg": 500
+                },
+                "nutrition_basis": "Per serving; recipe states 6 servings"
+            },
+            {
+                "recipe_id": 8,
+                "name": "Shrimp Cocktail",
+                "region": "Mexico",
+                "type_of_food": "Appetizer",
+                "diet": [
+                    "Pescatarian"
+                ],
+                "servings": 4,
+                "ingredients": [
+                    {
+                        "ingredient_id": 38,
+                        "name": "Cooked Shrimp, peeled and chopped",
+                        "quantity": 1.0,
+                        "measurement": "lb",
+                        "category": "Seafood"
+                    },
+                    {
+                        "ingredient_id": 39,
+                        "name": "Tomatoes, diced",
+                        "quantity": 1.0,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 40,
+                        "name": "Cucumber, diced",
+                        "quantity": 0.5,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 41,
+                        "name": "Red Onion, diced",
+                        "quantity": 0.25,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 42,
+                        "name": "Cilantro, chopped",
+                        "quantity": 0.25,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 43,
+                        "name": "Tomato or Clamato Juice",
+                        "quantity": 0.5,
+                        "measurement": "cup",
+                        "category": "Other"
+                    },
+                    {
+                        "ingredient_id": 44,
+                        "name": "Lime Juice",
+                        "quantity": 2.0,
+                        "measurement": "limes, juiced",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 45,
+                        "name": "Hot Sauce",
+                        "quantity": 1.0,
+                        "measurement": "tbsp (1–2)",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 46,
+                        "name": "Avocado, diced",
+                        "quantity": 0.5,
+                        "measurement": "whole",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 37,
+                        "name": "Salt and Black Pepper",
+                        "quantity": 1.0,
+                        "measurement": "to taste",
+                        "category": "Spices"
+                    }
+                ],
+                "directions": [
+                    "In a large bowl, combine the shrimp, tomatoes, cucumber, onion, cilantro, and avocado.",
+                    "Stir in the tomato juice, lime juice, and hot sauce.",
+                    "Season with salt and pepper.",
+                    "Chill for 20–30 minutes before serving.",
+                    "Serve cold with extra lime and hot sauce if desired."
+                ],
+                "nutrition": {
+                    "calories_kcal": 220,
+                    "protein_g": 25,
+                    "fat_g": 7,
+                    "carbohydrates_g": 12,
+                    "fiber_g": 4,
+                    "sodium_mg": null
+                },
+                "nutrition_basis": "Per serving; recipe states 4 servings"
+            },
+            {
+                "recipe_id": 9,
+                "name": "American Lemon Garlic Salmon",
+                "region": "USA",
+                "type_of_food": "Main Dish",
+                "diet": [
+                    "Pescatarian"
+                ],
+                "servings": 2,
+                "ingredients": [
+                    {
+                        "ingredient_id": 47,
+                        "name": "Salmon",
+                        "quantity": 2.0,
+                        "measurement": "fillets (6 oz each)",
+                        "category": "Seafood"
+                    },
+                    {
+                        "ingredient_id": 2,
+                        "name": "Olive Oil",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Oil"
+                    },
+                    {
+                        "ingredient_id": 31,
+                        "name": "Garlic, minced",
+                        "quantity": 2.0,
+                        "measurement": "cloves",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 48,
+                        "name": "Lemon Juice",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 49,
+                        "name": "Paprika",
+                        "quantity": 0.5,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 37,
+                        "name": "Salt and Black Pepper",
+                        "quantity": 1.0,
+                        "measurement": "to taste",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 36,
+                        "name": "Parsley, chopped",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Produce"
+                    }
+                ],
+                "directions": [
+                    "Preheat oven to 400°F (200°C).",
+                    "Place salmon on a lined baking sheet.",
+                    "Brush with olive oil, then season with garlic, lemon juice, paprika, salt, and pepper.",
+                    "Bake for 10–14 minutes, until the salmon flakes easily.",
+                    "Garnish with parsley and serve with your favorite vegetables."
+                ],
+                "nutrition": {
+                    "calories_kcal": 390,
+                    "protein_g": 38,
+                    "fat_g": 25,
+                    "carbohydrates_g": 2,
+                    "fiber_g": 0,
+                    "sodium_mg": null
+                },
+                "nutrition_basis": "Per 1 fillet"
+            },
+            {
+                "recipe_id": 10,
+                "name": "Steamed Ginger-Scallion Fish",
+                "region": "China",
+                "type_of_food": "Main Dish",
+                "diet": [
+                    "Pescatarian"
+                ],
+                "servings": 2,
+                "ingredients": [
+                    {
+                        "ingredient_id": 50,
+                        "name": "White Fish (cod or tilapia)",
+                        "quantity": 2.0,
+                        "measurement": "fillets (6 oz each)",
+                        "category": "Seafood"
+                    },
+                    {
+                        "ingredient_id": 26,
+                        "name": "Low-sodium Soy Sauce",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 29,
+                        "name": "Sesame Oil",
+                        "quantity": 1.0,
+                        "measurement": "tsp",
+                        "category": "Oil"
+                    },
+                    {
+                        "ingredient_id": 51,
+                        "name": "Fresh Ginger, thinly sliced",
+                        "quantity": 1.0,
+                        "measurement": "inch piece",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 32,
+                        "name": "Scallions, sliced",
+                        "quantity": 2.0,
+                        "measurement": "whole",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 31,
+                        "name": "Garlic, minced",
+                        "quantity": 1.0,
+                        "measurement": "clove",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 28,
+                        "name": "Rice Vinegar",
+                        "quantity": 1.0,
+                        "measurement": "tsp",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 52,
+                        "name": "Black Pepper",
+                        "quantity": 1.0,
+                        "measurement": "to taste",
+                        "category": "Spices"
+                    }
+                ],
+                "directions": [
+                    "Place the fish fillets on a heatproof plate and top with ginger and garlic.",
+                    "Steam for 8–10 minutes, or until the fish flakes easily.",
+                    "Drizzle with soy sauce, sesame oil, and rice vinegar.",
+                    "Garnish with sliced scallions and serve hot."
+                ],
+                "nutrition": {
+                    "calories_kcal": 220,
+                    "protein_g": 35,
+                    "fat_g": 8,
+                    "carbohydrates_g": 3,
+                    "fiber_g": 0.5,
+                    "sodium_mg": 550
+                },
+                "nutrition_basis": "Per 1 fillet"
+            },
+            {
+                "recipe_id": 11,
+                "name": "Greek Shrimp Saganaki",
+                "region": "Greece",
+                "type_of_food": "Main Dish",
+                "diet": [
+                    "Pescatarian"
+                ],
+                "servings": 4,
+                "ingredients": [
+                    {
+                        "ingredient_id": 53,
+                        "name": "Large Shrimp, peeled and deveined",
+                        "quantity": 1.0,
+                        "measurement": "lb",
+                        "category": "Seafood"
+                    },
+                    {
+                        "ingredient_id": 54,
+                        "name": "Extra-virgin Olive Oil",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Oil"
+                    },
+                    {
+                        "ingredient_id": 31,
+                        "name": "Garlic, minced",
+                        "quantity": 2.0,
+                        "measurement": "cloves",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 39,
+                        "name": "Tomatoes, diced",
+                        "quantity": 1.0,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 18,
+                        "name": "Onion, diced",
+                        "quantity": 0.25,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 4,
+                        "name": "Feta Cheese",
+                        "quantity": 2.0,
+                        "measurement": "oz",
+                        "category": "Dairy"
+                    },
+                    {
+                        "ingredient_id": 55,
+                        "name": "Dried Oregano",
+                        "quantity": 1.0,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 36,
+                        "name": "Parsley, chopped",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 48,
+                        "name": "Lemon Juice",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 37,
+                        "name": "Salt and Black Pepper",
+                        "quantity": 1.0,
+                        "measurement": "to taste",
+                        "category": "Spices"
+                    }
+                ],
+                "directions": [
+                    "Heat olive oil in a skillet over medium heat.",
+                    "Add onion and garlic and cook for 2–3 minutes.",
+                    "Add tomatoes, oregano, salt, and pepper. Simmer for 5 minutes.",
+                    "Add shrimp and cook for 3–4 minutes, until pink and cooked through.",
+                    "Sprinkle with feta and parsley, then cook for another 1–2 minutes.",
+                    "Finish with lemon juice and serve warm."
+                ],
+                "nutrition": {
+                    "calories_kcal": 290,
+                    "protein_g": 32,
+                    "fat_g": 14,
+                    "carbohydrates_g": 8,
+                    "fiber_g": 2,
+                    "sodium_mg": 650
+                },
+                "nutrition_basis": "Per serving; recipe states 4 servings"
+            },
+            {
+                "recipe_id": 12,
+                "name": "Bacon Cheeseburger Salad",
+                "region": "USA",
+                "type_of_food": "Main Dish",
+                "diet": [
+                    "Keto"
+                ],
+                "servings": 1,
+                "ingredients": [
+                    {
+                        "ingredient_id": 56,
+                        "name": "Ground Beef (80/20)",
+                        "quantity": 6.0,
+                        "measurement": "oz",
+                        "category": "Meat"
+                    },
+                    {
+                        "ingredient_id": 57,
+                        "name": "Uncured Bacon",
+                        "quantity": 2.0,
+                        "measurement": "slices",
+                        "category": "Meat"
+                    },
+                    {
+                        "ingredient_id": 58,
+                        "name": "Sharp Cheddar, shredded",
+                        "quantity": 0.25,
+                        "measurement": "cup",
+                        "category": "Dairy"
+                    },
+                    {
+                        "ingredient_id": 59,
+                        "name": "Romaine Lettuce, chopped",
+                        "quantity": 2.0,
+                        "measurement": "cups",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 60,
+                        "name": "Cherry Tomatoes, halved",
+                        "quantity": 0.25,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 61,
+                        "name": "Dill Pickle, diced, no sugar added",
+                        "quantity": 2.0,
+                        "measurement": "tbsp",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 62,
+                        "name": "Mayonnaise",
+                        "quantity": 1.5,
+                        "measurement": "tbsp",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 63,
+                        "name": "Yellow Mustard",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 64,
+                        "name": "Garlic Powder, Salt and Black Pepper",
+                        "quantity": 1.0,
+                        "measurement": "to taste",
+                        "category": "Spices"
+                    }
+                ],
+                "directions": [
+                    "Cook the bacon: Fry bacon slices in a skillet over medium heat until crispy. Remove and chop into bits.",
+                    "Brown the beef: In the same skillet with the leftover bacon fat, add the ground beef. Season with garlic powder, salt, and pepper. Cook until fully browned, then drain excess fat.",
+                    "Make the sauce: Whisk the mayonnaise and mustard together in a small bowl until smooth.",
+                    "Assemble: Fill a large serving bowl with chopped romaine lettuce. Top with the cooked ground beef, shredded cheddar cheese, chopped bacon, halved tomatoes, and pickles. Drizzle the sauce over the top."
+                ],
+                "nutrition": {
+                    "calories_kcal": 620,
+                    "protein_g": 38.1,
+                    "fat_g": 50.5,
+                    "carbohydrates_g": 4.2,
+                    "fiber_g": 1.2,
+                    "sodium_mg": 890
+                },
+                "nutrition_basis": "Unspecified in source",
+                "servings_note": "Estimated yield; not specified in original dataset."
+            },
+            {
+                "recipe_id": 13,
+                "name": "Cochinita Pibil Lettuce Wraps",
+                "region": "Mexico",
+                "type_of_food": "Main Dish",
+                "diet": [
+                    "Keto"
+                ],
+                "servings": 4,
+                "ingredients": [
+                    {
+                        "ingredient_id": 65,
+                        "name": "Pork Shoulder",
+                        "quantity": 1.5,
+                        "measurement": "lb",
+                        "category": "Meat"
+                    },
+                    {
+                        "ingredient_id": 66,
+                        "name": "Achiote Paste",
+                        "quantity": 2.0,
+                        "measurement": "oz",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 44,
+                        "name": "Lime Juice",
+                        "quantity": 0.25,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 67,
+                        "name": "Apple Cider Vinegar",
+                        "quantity": 0.25,
+                        "measurement": "cup",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 31,
+                        "name": "Garlic, minced",
+                        "quantity": 4.0,
+                        "measurement": "cloves",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 68,
+                        "name": "Mexican Oregano",
+                        "quantity": 1.0,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 19,
+                        "name": "Cumin",
+                        "quantity": 0.5,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 69,
+                        "name": "Smoked Paprika",
+                        "quantity": 0.5,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 70,
+                        "name": "Bay Leaf",
+                        "quantity": 1.0,
+                        "measurement": "whole",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 71,
+                        "name": "Pickled Red Onions, unsweetened",
+                        "quantity": 0.5,
+                        "measurement": "cup",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 72,
+                        "name": "Iceberg or Romaine Lettuce",
+                        "quantity": 8.0,
+                        "measurement": "large leaves",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 37,
+                        "name": "Salt and Black Pepper",
+                        "quantity": 1.0,
+                        "measurement": "to taste",
+                        "category": "Spices"
+                    }
+                ],
+                "directions": [
+                    "Prepare the marinade: In a blender, combine the achiote paste, lime juice, apple cider vinegar, minced garlic, oregano, cumin, and paprika. Blend until completely smooth.",
+                    "Marinate the pork: Cut the pork shoulder into large 2-inch chunks. Coat thoroughly in the marinade, add the bay leaf, and let sit in the refrigerator for at least 1 hour.",
+                    "Slow cook: Place the marinated meat and all remaining liquid into a slow cooker. Cover and cook on Low for 8 hours until the pork is tender enough to pull apart.",
+                    "Shred: Remove the bay leaf. Use two forks to shred the pork directly into its seasoned cooking juices.",
+                    "Serve: Spoon the rich pork into crisp lettuce cups and top with homemade pickled red onions."
+                ],
+                "nutrition": {
+                    "calories_kcal": 390,
+                    "protein_g": 36.3,
+                    "fat_g": 24.1,
+                    "carbohydrates_g": 5.5,
+                    "fiber_g": 1.5,
+                    "sodium_mg": 620
+                },
+                "nutrition_basis": "Unspecified in source",
+                "servings_note": "Estimated yield; not specified in original dataset."
+            },
+            {
+                "recipe_id": 14,
+                "name": "Chicken Egg Drop Soup",
+                "region": "China",
+                "type_of_food": "Appetizer",
+                "diet": [
+                    "Keto"
+                ],
+                "servings": 2,
+                "ingredients": [
+                    {
+                        "ingredient_id": 73,
+                        "name": "Chicken Broth",
+                        "quantity": 2.0,
+                        "measurement": "cups",
+                        "category": "Canned Goods"
+                    },
+                    {
+                        "ingredient_id": 74,
+                        "name": "Cooked Chicken Breast, shredded",
+                        "quantity": 4.0,
+                        "measurement": "oz",
+                        "category": "Meat"
+                    },
+                    {
+                        "ingredient_id": 75,
+                        "name": "Eggs, beaten",
+                        "quantity": 2.0,
+                        "measurement": "large",
+                        "category": "Other"
+                    },
+                    {
+                        "ingredient_id": 76,
+                        "name": "White Mushrooms, sliced",
+                        "quantity": 0.5,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 77,
+                        "name": "Soy Sauce or Tamari",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 29,
+                        "name": "Sesame Oil",
+                        "quantity": 1.0,
+                        "measurement": "tsp",
+                        "category": "Oil"
+                    },
+                    {
+                        "ingredient_id": 78,
+                        "name": "Ginger Paste",
+                        "quantity": 0.5,
+                        "measurement": "tsp",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 79,
+                        "name": "Green Onions, chopped",
+                        "quantity": 2.0,
+                        "measurement": "tbsp",
+                        "category": "Produce"
+                    }
+                ],
+                "directions": [
+                    "Simmer: Bring the chicken broth, ginger paste, sliced mushrooms, and soy sauce to a boil in a small pot, then lower heat and simmer for 5 minutes.",
+                    "Add Chicken: Stir in the shredded chicken breast to let it warm through.",
+                    "Egg Ribbon: Turn the heat down to a low simmer. Slowly drizzle the beaten eggs into the simmering broth while gently stirring the soup in a circular motion to create fine egg ribbons.",
+                    "Finish: Turn off the heat, stir in the sesame oil, and top with chopped green onions before serving."
+                ],
+                "nutrition": {
+                    "calories_kcal": 310,
+                    "protein_g": 38.5,
+                    "fat_g": 16.2,
+                    "carbohydrates_g": 3.8,
+                    "fiber_g": 1.3,
+                    "sodium_mg": 1120
+                },
+                "nutrition_basis": "Unspecified in source",
+                "servings_note": "Estimated yield; not specified in original dataset."
+            },
+            {
+                "recipe_id": 15,
+                "name": "Mediterranean seasoned Alaskan Salmon with brown rice",
+                "region": "USA",
+                "type_of_food": "Main Dish",
+                "diet": [
+                    "Mediterranean"
+                ],
+                "servings": 2,
+                "ingredients": [
+                    {
+                        "ingredient_id": 81,
+                        "name": "Alaskan Salmon",
+                        "quantity": 2.0,
+                        "measurement": "fillets",
+                        "category": "Seafood"
+                    },
+                    {
+                        "ingredient_id": 82,
+                        "name": "Brown Rice",
+                        "quantity": 1.0,
+                        "measurement": "cup",
+                        "category": "Grains"
+                    },
+                    {
+                        "ingredient_id": 2,
+                        "name": "Olive Oil",
+                        "quantity": 1.0,
+                        "measurement": "as needed",
+                        "category": "Oil"
+                    },
+                    {
+                        "ingredient_id": 83,
+                        "name": "Water",
+                        "quantity": 2.0,
+                        "measurement": "cups",
+                        "category": "Other"
+                    },
+                    {
+                        "ingredient_id": 84,
+                        "name": "Garlic Powder",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 55,
+                        "name": "Dried Oregano",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 85,
+                        "name": "Dried Basil",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 86,
+                        "name": "Ground Cumin",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 87,
+                        "name": "Dried Thyme",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 88,
+                        "name": "Dried Parsley",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 89,
+                        "name": "Onion Powder",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 52,
+                        "name": "Black Pepper",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 90,
+                        "name": "Cinnamon",
+                        "quantity": 0.5,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    }
+                ],
+                "directions": [
+                    "Preheat oven to 350°F (176°C).",
+                    "Place foil onto a baking sheet.",
+                    "Put Olive oil onto the skin side of the fish before setting it onto the foil lined baking sheet.",
+                    "Season the fish with a mediterranean spice mix (one is provided at the top if you don’t have one.)",
+                    "Put the fish in the oven for 20 to 25 minutes.",
+                    "For the rice, put 1 cup of washed brown rice into a rice maker and add two cups of water."
+                ],
+                "nutrition": {
+                    "calories_kcal": 430,
+                    "protein_g": 38,
+                    "fat_g": 21,
+                    "carbohydrates_g": 28,
+                    "fiber_g": 3,
+                    "sodium_mg": 400
+                },
+                "nutrition_basis": "Per serving; recipe yield not explicitly stated",
+                "servings_note": "Estimated yield; not specified in original dataset."
+            },
+            {
+                "recipe_id": 16,
+                "name": "Grilled Chicken Fajita bowl",
+                "region": "Mexico",
+                "type_of_food": "Main Dish",
+                "diet": [
+                    "Mediterranean"
+                ],
+                "servings": 2,
+                "ingredients": [
+                    {
+                        "ingredient_id": 1,
+                        "name": "Chicken Breast",
+                        "quantity": 2.0,
+                        "measurement": "whole",
+                        "category": "Meat"
+                    },
+                    {
+                        "ingredient_id": 91,
+                        "name": "Extra-virgin Olive Oil (chicken)",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Oil"
+                    },
+                    {
+                        "ingredient_id": 92,
+                        "name": "Smoked Paprika (chicken)",
+                        "quantity": 1.0,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 93,
+                        "name": "Ground Cumin (chicken)",
+                        "quantity": 1.0,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 55,
+                        "name": "Dried Oregano",
+                        "quantity": 1.0,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 84,
+                        "name": "Garlic Powder",
+                        "quantity": 0.5,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 89,
+                        "name": "Onion Powder",
+                        "quantity": 0.5,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 94,
+                        "name": "Black Pepper (chicken)",
+                        "quantity": 0.25,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 95,
+                        "name": "Salt",
+                        "quantity": 0.5,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 48,
+                        "name": "Lemon Juice",
+                        "quantity": 0.5,
+                        "measurement": "lemon, juiced",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 9,
+                        "name": "Bell Pepper",
+                        "quantity": 1.0,
+                        "measurement": "whole",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 96,
+                        "name": "Red Onion",
+                        "quantity": 1.0,
+                        "measurement": "small",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 97,
+                        "name": "Extra-virgin Olive Oil (vegetables)",
+                        "quantity": 1.0,
+                        "measurement": "tsp",
+                        "category": "Oil"
+                    },
+                    {
+                        "ingredient_id": 98,
+                        "name": "Smoked Paprika (vegetables)",
+                        "quantity": 0.5,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 99,
+                        "name": "Cumin (vegetables)",
+                        "quantity": 1.2,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 100,
+                        "name": "Black Pepper (vegetables)",
+                        "quantity": 0.25,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 101,
+                        "name": "Cooked Brown Rice",
+                        "quantity": 1.0,
+                        "measurement": "cup",
+                        "category": "Grains"
+                    },
+                    {
+                        "ingredient_id": 102,
+                        "name": "Chickpeas",
+                        "quantity": 1.0,
+                        "measurement": "cup",
+                        "category": "Canned Goods"
+                    },
+                    {
+                        "ingredient_id": 60,
+                        "name": "Cherry Tomatoes, halved",
+                        "quantity": 0.5,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 3,
+                        "name": "Cucumber",
+                        "quantity": 0.5,
+                        "measurement": "whole",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 103,
+                        "name": "Kalamata Olives, sliced",
+                        "quantity": 0.25,
+                        "measurement": "cup",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 4,
+                        "name": "Feta Cheese",
+                        "quantity": 0.25,
+                        "measurement": "cup",
+                        "category": "Dairy"
+                    },
+                    {
+                        "ingredient_id": 104,
+                        "name": "Parsley or Cilantro",
+                        "quantity": 2.0,
+                        "measurement": "tbsp",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 105,
+                        "name": "Mediterranean Yogurt Sauce",
+                        "quantity": 1.0,
+                        "measurement": "as needed",
+                        "category": "Condiments"
+                    }
+                ],
+                "directions": [
+                    "Marinate the chicken in the olive oil, paprika, cumin, oregano, garlic, onion, black pepper, salt and lemon juice. Make sure to coat the chicken and let it marinate for at least 15 minutes.",
+                    "Preheat grill to a medium to high heat.",
+                    "Grill the chicken for 5-7 minutes per side, or until the thickest part hits 165°F (74°C).",
+                    "Grill the vegetables for 5-8 minutes after tossing the pepper and onion with olive oil, paprika, cumin and black pepper.",
+                    "Build the bowls by filling them with 1 cup of cooked brown rice. Add the chickpeas, chicken, vegetables, tomatoes, cucumber, olives and feta.",
+                    "Finish with the sauce, parsley or cilantro if you would like."
+                ],
+                "nutrition": {
+                    "calories_kcal": 650,
+                    "protein_g": 55,
+                    "fat_g": 22,
+                    "carbohydrates_g": 61,
+                    "fiber_g": 13,
+                    "sodium_mg": 850
+                },
+                "nutrition_basis": "Per serving; recipe yield not explicitly stated",
+                "servings_note": "Estimated yield; not specified in original dataset."
+            },
+            {
+                "recipe_id": 17,
+                "name": "Mediterranean-Friendly Ginger Chicken and Vegetable bowl",
+                "region": "China",
+                "type_of_food": "Main Dish",
+                "diet": [
+                    "Mediterranean"
+                ],
+                "servings": 2,
+                "ingredients": [
+                    {
+                        "ingredient_id": 1,
+                        "name": "Chicken Breast",
+                        "quantity": 2.0,
+                        "measurement": "whole",
+                        "category": "Meat"
+                    },
+                    {
+                        "ingredient_id": 2,
+                        "name": "Olive Oil",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Oil"
+                    },
+                    {
+                        "ingredient_id": 106,
+                        "name": "Vegetable Mix",
+                        "quantity": 1.0,
+                        "measurement": "bag",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 107,
+                        "name": "Garlic",
+                        "quantity": 2.0,
+                        "measurement": "cloves",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 108,
+                        "name": "Ginger",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 10,
+                        "name": "Soy Sauce",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 28,
+                        "name": "Rice Vinegar",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 109,
+                        "name": "Honey",
+                        "quantity": 1.0,
+                        "measurement": "tsp",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 29,
+                        "name": "Sesame Oil",
+                        "quantity": 0.5,
+                        "measurement": "tsp",
+                        "category": "Oil"
+                    },
+                    {
+                        "ingredient_id": 82,
+                        "name": "Brown Rice",
+                        "quantity": 1.0,
+                        "measurement": "as needed",
+                        "category": "Grains"
+                    },
+                    {
+                        "ingredient_id": 110,
+                        "name": "Sesame Seeds",
+                        "quantity": 1.0,
+                        "measurement": "as needed",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 52,
+                        "name": "Black Pepper",
+                        "quantity": 1.0,
+                        "measurement": "to taste",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 111,
+                        "name": "Green Onions",
+                        "quantity": 1.0,
+                        "measurement": "as needed",
+                        "category": "Produce"
+                    }
+                ],
+                "directions": [
+                    "In a small bowl, mix the soy sauce, rice vinegar, honey, sesame oil, garlic, ginger and black pepper.",
+                    "Heat the olive oil in a large skillet over medium-high heat. Add the chicken and cook for 5-7 minutes, stirring occasionally, until fully cooked.",
+                    "Add the vegetables and cook for 5-7 minutes, stirring frequently until the vegetables are cooked.",
+                    "Pour the sauce over the chicken and vegetables. Stir well and cook for an additional 1-2 minutes.",
+                    "Divide the cooked brown rice between two bowls and top with the chicken and vegetables. Garnish with the green onions and sesame seeds if desired."
+                ],
+                "nutrition": {
+                    "calories_kcal": 560,
+                    "protein_g": 48,
+                    "fat_g": 17,
+                    "carbohydrates_g": 53,
+                    "fiber_g": 8,
+                    "sodium_mg": 600
+                },
+                "nutrition_basis": "Per serving"
+            },
+            {
+                "recipe_id": 18,
+                "name": "Greek Lemon-Oregano Salmon",
+                "region": "Greece",
+                "type_of_food": "Main Dish",
+                "diet": [
+                    "Mediterranean"
+                ],
+                "servings": 2,
+                "ingredients": [
+                    {
+                        "ingredient_id": 47,
+                        "name": "Salmon",
+                        "quantity": 2.0,
+                        "measurement": "fillets",
+                        "category": "Seafood"
+                    },
+                    {
+                        "ingredient_id": 2,
+                        "name": "Olive Oil",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Oil"
+                    },
+                    {
+                        "ingredient_id": 55,
+                        "name": "Dried Oregano",
+                        "quantity": 1.0,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 52,
+                        "name": "Black Pepper",
+                        "quantity": 0.5,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 95,
+                        "name": "Salt",
+                        "quantity": 0.5,
+                        "measurement": "tsp",
+                        "category": "Spices"
+                    },
+                    {
+                        "ingredient_id": 48,
+                        "name": "Lemon Juice",
+                        "quantity": 1.0,
+                        "measurement": "as needed",
+                        "category": "Produce"
+                    }
+                ],
+                "directions": [
+                    "Preheat oven to 400°F (200°C).",
+                    "Place salmon on a foil-lined baking sheet.",
+                    "Drizzle with olive oil and squeeze lemon juice over the salmon.",
+                    "Sprinkle with oregano, pepper, and salt.",
+                    "Bake for 12-15 minutes, or until the salmon flakes easily with a fork.",
+                    "Serve with extra lemon if desired."
+                ],
+                "nutrition": {
+                    "calories_kcal": 390,
+                    "protein_g": 35,
+                    "fat_g": 27,
+                    "carbohydrates_g": 3,
+                    "fiber_g": 1,
+                    "sodium_mg": 650
+                },
+                "nutrition_basis": "Nutrition basis not explicitly stated",
+                "servings_note": "Estimated yield; not specified in original dataset."
+            },
+            {
+                "recipe_id": 19,
+                "name": "Potion of Healing",
+                "region": "Fantasy",
+                "type_of_food": "Potion",
+                "diet": [
+                    "Vegetarian"
+                ],
+                "servings": 1,
+                "ingredients": [
+                    {
+                        "ingredient_id": 112,
+                        "name": "Strawberries",
+                        "quantity": 1.0,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 113,
+                        "name": "Banana",
+                        "quantity": 1.0,
+                        "measurement": "whole",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 114,
+                        "name": "Plain Greek Yogurt",
+                        "quantity": 0.5,
+                        "measurement": "cup",
+                        "category": "Dairy"
+                    },
+                    {
+                        "ingredient_id": 83,
+                        "name": "Water",
+                        "quantity": 0.5,
+                        "measurement": "cup",
+                        "category": "Other"
+                    }
+                ],
+                "directions": [
+                    "Wash and hull strawberries. Peel banana.",
+                    "Blend all ingredients until smooth. Serve chilled."
+                ],
+                "nutrition": {
+                    "calories_kcal": 250,
+                    "protein_g": 13,
+                    "fat_g": 2,
+                    "carbohydrates_g": 49,
+                    "fiber_g": 6,
+                    "sodium_mg": 55
+                },
+                "nutrition_basis": "Estimated per serving; fantasy name only."
+            },
+            {
+                "recipe_id": 20,
+                "name": "Potion of Mana",
+                "region": "Fantasy",
+                "type_of_food": "Potion",
+                "diet": [
+                    "Vegetarian"
+                ],
+                "servings": 1,
+                "ingredients": [
+                    {
+                        "ingredient_id": 115,
+                        "name": "Blueberries",
+                        "quantity": 0.5,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 48,
+                        "name": "Lemon Juice",
+                        "quantity": 2.0,
+                        "measurement": "tbsp",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 109,
+                        "name": "Honey",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Condiments"
+                    },
+                    {
+                        "ingredient_id": 83,
+                        "name": "Water",
+                        "quantity": 1.0,
+                        "measurement": "cup",
+                        "category": "Other"
+                    }
+                ],
+                "directions": [
+                    "Mash blueberries with lemon juice and honey.",
+                    "Stir in cold water and serve over ice."
+                ],
+                "nutrition": {
+                    "calories_kcal": 115,
+                    "protein_g": 1,
+                    "fat_g": 0,
+                    "carbohydrates_g": 30,
+                    "fiber_g": 2,
+                    "sodium_mg": 10
+                },
+                "nutrition_basis": "Estimated per serving; fantasy name only."
+            },
+            {
+                "recipe_id": 21,
+                "name": "Potion of Strength",
+                "region": "Fantasy",
+                "type_of_food": "Potion",
+                "diet": [
+                    "Vegetarian"
+                ],
+                "servings": 1,
+                "ingredients": [
+                    {
+                        "ingredient_id": 116,
+                        "name": "Milk",
+                        "quantity": 1.0,
+                        "measurement": "cup",
+                        "category": "Dairy"
+                    },
+                    {
+                        "ingredient_id": 117,
+                        "name": "Peanut Butter",
+                        "quantity": 2.0,
+                        "measurement": "tbsp",
+                        "category": "Other"
+                    },
+                    {
+                        "ingredient_id": 113,
+                        "name": "Banana",
+                        "quantity": 1.0,
+                        "measurement": "whole",
+                        "category": "Produce"
+                    }
+                ],
+                "directions": [
+                    "Peel banana.",
+                    "Blend with milk and peanut butter until smooth."
+                ],
+                "nutrition": {
+                    "calories_kcal": 445,
+                    "protein_g": 16,
+                    "fat_g": 24,
+                    "carbohydrates_g": 45,
+                    "fiber_g": 5,
+                    "sodium_mg": 230
+                },
+                "nutrition_basis": "Estimated per serving; fantasy name only."
+            },
+            {
+                "recipe_id": 22,
+                "name": "Potion of Swiftness",
+                "region": "Fantasy",
+                "type_of_food": "Potion",
+                "diet": [
+                    "Vegetarian"
+                ],
+                "servings": 1,
+                "ingredients": [
+                    {
+                        "ingredient_id": 118,
+                        "name": "Brewed Black Tea",
+                        "quantity": 1.0,
+                        "measurement": "cup",
+                        "category": "Other"
+                    },
+                    {
+                        "ingredient_id": 119,
+                        "name": "Orange Juice",
+                        "quantity": 2.0,
+                        "measurement": "tbsp",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 109,
+                        "name": "Honey",
+                        "quantity": 1.0,
+                        "measurement": "tsp",
+                        "category": "Condiments"
+                    }
+                ],
+                "directions": [
+                    "Brew tea and allow it to cool.",
+                    "Stir in orange juice and honey. Serve chilled."
+                ],
+                "nutrition": {
+                    "calories_kcal": 36,
+                    "protein_g": 0,
+                    "fat_g": 0,
+                    "carbohydrates_g": 9,
+                    "fiber_g": 0,
+                    "sodium_mg": 5
+                },
+                "nutrition_basis": "Estimated per serving; fantasy name only."
+            },
+            {
+                "recipe_id": 23,
+                "name": "Potion of Fire Resistance",
+                "region": "Fantasy",
+                "type_of_food": "Potion",
+                "diet": [
+                    "Vegetarian"
+                ],
+                "servings": 1,
+                "ingredients": [
+                    {
+                        "ingredient_id": 3,
+                        "name": "Cucumber",
+                        "quantity": 0.5,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 120,
+                        "name": "Mint",
+                        "quantity": 5.0,
+                        "measurement": "leaves",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 44,
+                        "name": "Lime Juice",
+                        "quantity": 1.0,
+                        "measurement": "tbsp",
+                        "category": "Produce"
+                    },
+                    {
+                        "ingredient_id": 83,
+                        "name": "Water",
+                        "quantity": 1.0,
+                        "measurement": "cup",
+                        "category": "Other"
+                    }
+                ],
+                "directions": [
+                    "Slice cucumber and lightly crush mint.",
+                    "Combine with lime juice and cold water. Chill before serving."
+                ],
+                "nutrition": {
+                    "calories_kcal": 12,
+                    "protein_g": 0.4,
+                    "fat_g": 0,
+                    "carbohydrates_g": 3,
+                    "fiber_g": 0.5,
+                    "sodium_mg": 5
+                },
+                "nutrition_basis": "Estimated per serving; fantasy name only."
+            },
+            {
+                "recipe_id": 24,
+                "name": "Potion of Night Vision",
+                "region": "Fantasy",
+                "type_of_food": "Potion",
+                "diet": [
+                    "Vegetarian"
+                ],
+                "servings": 1,
+                "ingredients": [
+                    {
+                        "ingredient_id": 121,
+                        "name": "Carrot Juice",
+                        "quantity": 0.5,
+                        "measurement": "cup",
+                        "category": "Other"
+                    },
+                    {
+                        "ingredient_id": 119,
+                        "name": "Orange Juice",
+                        "quantity": 0.5,
+                        "measurement": "cup",
+                        "category": "Produce"
+                    }
+                ],
+                "directions": [
+                    "Combine both juices.",
+                    "Stir and serve chilled."
+                ],
+                "nutrition": {
+                    "calories_kcal": 103,
+                    "protein_g": 2,
+                    "fat_g": 0,
+                    "carbohydrates_g": 24,
+                    "fiber_g": 1,
+                    "sodium_mg": 35
+                },
+                "nutrition_basis": "Estimated per serving; fantasy name only."
+            }
+        ]
+    },
+    "pantry": {
+        "ingredients": [
+            {
+                "ingredient_id": 2,
+                "name": "Olive Oil",
+                "quantity": 10,
+                "measurement": "tbsp",
+                "category": "Oil"
+            },
+            {
+                "ingredient_id": 3,
+                "name": "Cucumber",
+                "quantity": 2,
+                "measurement": "cups",
+                "category": "Produce"
+            },
+            {
+                "ingredient_id": 4,
+                "name": "Feta Cheese",
+                "quantity": 1,
+                "measurement": "cup",
+                "category": "Dairy"
+            },
+            {
+                "ingredient_id": 8,
+                "name": "Broccoli",
+                "quantity": 3,
+                "measurement": "cups",
+                "category": "Produce"
+            },
+            {
+                "ingredient_id": 9,
+                "name": "Bell Pepper",
+                "quantity": 2,
+                "measurement": "whole",
+                "category": "Produce"
+            },
+            {
+                "ingredient_id": 10,
+                "name": "Soy Sauce",
+                "quantity": 12,
+                "measurement": "tbsp",
+                "category": "Condiments"
+            }
+        ]
+    },
+    "shopping_list": {
+        "recipes": [
+            "Greek Chicken Salad",
+            "Spaghetti and Meat Sauce"
+        ],
+        "ingredients": [
+            {
+                "ingredient_id": 1,
+                "name": "Chicken Breast",
+                "quantity_needed": 12,
+                "quantity_in_pantry": 0,
+                "quantity_to_buy": 12,
+                "measurement": "oz",
+                "category": "Meat",
+                "recipes": [
+                    "Greek Chicken Salad"
+                ],
+                "custom_item": false,
+                "purchased": false
+            },
+            {
+                "ingredient_id": 5,
+                "name": "Spaghetti",
+                "quantity_needed": 16,
+                "quantity_in_pantry": 0,
+                "quantity_to_buy": 16,
+                "measurement": "oz",
+                "category": "Grains",
+                "recipes": [
+                    "Spaghetti and Meat Sauce"
+                ],
+                "custom_item": false,
+                "purchased": false
+            },
+            {
+                "ingredient_id": 6,
+                "name": "Ground Beef",
+                "quantity_needed": 1,
+                "quantity_in_pantry": 0,
+                "quantity_to_buy": 1,
+                "measurement": "lb",
+                "category": "Meat",
+                "recipes": [
+                    "Spaghetti and Meat Sauce"
+                ],
+                "custom_item": false,
+                "purchased": true
+            },
+            {
+                "ingredient_id": 7,
+                "name": "Tomato Sauce",
+                "quantity_needed": 24,
+                "quantity_in_pantry": 0,
+                "quantity_to_buy": 24,
+                "measurement": "oz",
+                "category": "Canned Goods",
+                "recipes": [
+                    "Spaghetti and Meat Sauce"
+                ],
+                "custom_item": false,
+                "purchased": false
+            },
+            {
+                "ingredient_id": 11,
+                "name": "Paper Towels",
+                "quantity_needed": 1,
+                "quantity_in_pantry": 0,
+                "quantity_to_buy": 1,
+                "measurement": "package",
+                "category": "Other",
+                "recipes": [],
+                "custom_item": true,
+                "purchased": false
+            }
+        ]
+    },
+    "recipe_availability": [
+        {
+            "recipe": "Greek Chicken Salad",
+            "can_make": false,
+            "missing_ingredients": [
+                {
+                    "name": "Chicken Breast",
+                    "quantity_missing": 12,
+                    "measurement": "oz"
+                }
+            ]
+        },
+        {
+            "recipe": "Vegetable Stir Fry",
+            "can_make": true,
+            "missing_ingredients": []
+        },
+        {
+            "recipe": "Spaghetti and Meat Sauce",
+            "can_make": false,
+            "missing_ingredients": [
+                {
+                    "name": "Spaghetti",
+                    "quantity_missing": 16,
+                    "measurement": "oz"
+                },
+                {
+                    "name": "Ground Beef",
+                    "quantity_missing": 1,
+                    "measurement": "lb"
+                },
+                {
+                    "name": "Tomato Sauce",
+                    "quantity_missing": 24,
+                    "measurement": "oz"
+                }
+            ]
+        }
+    ],
+    "meal_plan": {
+        "week": [
+            {
+                "day": "Monday",
+                "meals": [
+                    {
+                        "recipe_id": 3,
+                        "recipe": "Vegetable Stir Fry"
+                    }
+                ]
+            },
+            {
+                "day": "Wednesday",
+                "meals": [
+                    {
+                        "recipe_id": 1,
+                        "recipe": "Greek Chicken Salad"
+                    }
+                ]
+            },
+            {
+                "day": "Friday",
+                "meals": [
+                    {
+                        "recipe_id": 2,
+                        "recipe": "Spaghetti and Meat Sauce"
+                    }
+                ]
+            }
+        ]
+    }
+}
